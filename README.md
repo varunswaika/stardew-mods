@@ -1,6 +1,6 @@
 # stardew-mods
 
-Two SMAPI mods for co-op Stardew Valley, in C#:
+Two SMAPI mods for co-op Stardew Valley, in C#: a slower day clock synced from the host, and a bridge that runs Hired Hands in multiplayer.
 
 - **Co-op Longer Days** (version 1.2.1): a slower day clock, with the host's setting sent to every player.
 - **Hired Hands Co-op Bridge** (version 1.0.0): lets the Hired Hands mod 1.2.1 run in multiplayer, with the host in charge.
